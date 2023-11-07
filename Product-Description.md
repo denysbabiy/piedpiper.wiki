@@ -1,8 +1,9 @@
-### Product: Audio transcription service 
+### Product
+Audio transcription service 
 
 Audio Transcription Service is a web application that provides users with the ability to convert audio data into text. 
 
-### Main features: 
+### Main features
 
 1. Upload audio or video: Users are allowed to upload audio files to our service. Audio formats can include the most common formats such as MP3, WAV and others.
 
@@ -16,6 +17,6 @@ Audio Transcription Service is a web application that provides users with the ab
 
 6. Security and privacy: All user data, including their audio files and transcriptions, must be protected. The system must use current security and privacy standards to protect user data.
 
-### Target Audience:
+### Target Audience
 
 Our product is designed for a wide range of users, including students, academics, journalists, office workers and anyone interested in converting audio to text.
