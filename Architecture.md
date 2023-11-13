@@ -1,4 +1,6 @@
-![piedpng](https://github.com/denysbabiy/piedpiper/assets/73616033/e5799ae3-fe7d-42eb-bb3b-e57f6e3f16ee)
+
+![image](https://github.com/denysbabiy/piedpiper/assets/73616033/4f968a81-007a-4ecb-8170-e6126574b421)
+
 
 The architecture for the Audio Transcription Service as depicted in the image is designed to leverage various cloud services and components to provide a seamless experience for converting audio data into text. Here's a detailed breakdown of the architecture:
 
